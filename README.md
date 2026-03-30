@@ -1,43 +1,51 @@
-# Astro Starter Kit: Minimal
+# Astro + pretext playground
 
-```sh
-pnpm create astro@latest -- --template minimal
+This repository is an Astro-powered web page for trying and validating the
+[@chenglou/pretext](https://github.com/chenglou/pretext) JavaScript library.
+The goal is to experiment with multiline text measurement and layout behavior
+in a simple browser environment.
+
+## Purpose
+
+- Provide a minimal Astro app to integrate and exercise pretext.
+- Offer a quick sandbox for visual checks and layout experiments.
+- Keep setup lightweight for iteration and learning.
+
+## Getting started
+
+```bash
+git clone https://github.com/Dario849/pretext-astro.git
+cd pretext-astro
+pnpm install
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Run the local dev server:
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```bash
+pnpm run dev
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Open the app at `http://localhost:4321`.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Available scripts
 
-Any static assets, like images, can be placed in the `public/` directory.
+```bash
+pnpm run dev      # Start Astro dev server
+pnpm run build    # Build production output
+pnpm run preview  # Preview production build locally
+```
 
-## 🧞 Commands
+## Project structure
 
-All commands are run from the root of the project, from a terminal:
+- `src/pages/index.astro` - Main page used to test pretext integration.
+- `public/` - Static assets served by Astro.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+## Notes
 
-## 👀 Want to learn more?
+pretext is a text measurement and layout library, not a test runner. This
+project uses Astro to host a page where that layout behavior can be explored.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Acknowledgements
+
+- [Astro](https://astro.build/) - Web framework for content-driven sites.
+- [pretext](https://github.com/chenglou/pretext) - JavaScript/TypeScript library for multiline text measurement and layout.
